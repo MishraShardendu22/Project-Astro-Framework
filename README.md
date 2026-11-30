@@ -45,4 +45,4 @@ To view or modify the project locally:
 
 ## Contact
 
-Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/shardendumishra22/) or [Twitter](https://x.com/Shardendu_M).
+Feel free to reach out to me on [LinkedIn](https://www.linkedin.com/in/mishrashardendu22/) or [Twitter](https://x.com/Shardendu_M).

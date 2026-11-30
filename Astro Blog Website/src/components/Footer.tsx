@@ -15,7 +15,7 @@ export const FooterComponent = () => {
                 className="text-3xl font-bold text-purple-400 w-full min-w-[300px] h-[40px] overflow-hidden"
               ></h2>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
-                <SocialLink href="https://leetcode.com/u/ShardenduMishra22/" icon={<Code size={20} />} label="LeetCode" text="LeetCode" />
+                <SocialLink href="https://leetcode.com/u/MishraShardendu22/" icon={<Code size={20} />} label="LeetCode" text="LeetCode" />
                 <SocialLink href="https://github.com/ShardenduMishra22" icon={<Github size={20} />} label="GitHub" text="GitHub" />
                 <SocialLink href="https://www.instagram.com/shardendumishra22?igsh=NHAyZWlvODF1cWs0" icon={<Instagram size={20} />} label="Instagram" text="Instagram" />
                 <SocialLink href="https://x.com/Shardendu_M" icon={<Twitter size={20} />} label="Twitter" text="Twitter" />
